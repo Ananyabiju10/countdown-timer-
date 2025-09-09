@@ -1,0 +1,25 @@
+body {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  height: 100vh;             /* full screen height */
+  margin: 0;
+  background: #2c3e50;
+  font-family: Arial, sans-serif;
+}
+
+#countdown {
+  font-size: 10rem;          /* made it much bigger */
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+
+
+.timer-container {
+  background: #ecf0f1;
+  padding: 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
